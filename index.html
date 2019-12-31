@@ -1,0 +1,528 @@
+<!-- Include Header Partial -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+
+    <meta name="description" content="My Name is Neil Symester, Front End Web Developer, I build sites of dreams">
+    <meta name="keywords" content="HTML, CSS, Accessibility, JavaScript, MySQL, PHP, Web Development, jQuery, PSD2HTML">
+    <meta name="author" content="Neil Symester">
+    <meta name="copyright" content="copyright (c) 2011-2018 Neil Symester">
+
+    <title>Neil Symester's Portfolio</title>
+
+    <!-- Material Design Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700" type="text/css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+    <!-- Material Design  -->
+    <link href="/assets/materialize/css/materialize.css" type="text/css" rel="stylesheet">
+
+    <!-- Custom-->
+    <link href="/assets/css/styles.css" type="text/css" rel="stylesheet">
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-23419984-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'UA-23419984-1');
+    </script>
+
+</head>
+
+<body>
+
+    <main>
+
+        <!-- Include Menu Partial -->
+        <div class="navbar-fixed">
+            <nav class="nav">
+                <div class="nav-wrapper blue">
+                    <div class="container">
+                        <a href="#" data-target="nav-mobile" class="sidenav-trigger show-on-small"><i
+                                class="material-icons">menu</i></a>
+                        <ul class="nav__main center hide-on-med-and-down">
+                            <li class="nav__item"> <a class="nav__link" href="#home" title="Home">Home</a> </li>
+                            <li class="nav__item"> <a class="nav__link" href="#about" title="About Section">About</a>
+                            </li>
+                            <li class="nav__item"> <a class="nav__link" href="#skills" title="Skills Section">Skills</a>
+                            </li>
+                            <li class="nav__item"> <a class="nav__link" href="#experience"
+                                    title="Experience Section">Experience</a> </li>
+                            <li class="nav__item"> <a class="nav__link" href="#projects"
+                                    title="Projects Section">Projects</a> </li>
+                            <li class="nav__item"> <a class="nav__link" href="#contact" title="Contact Section">Contact
+                                    Me</a> </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <ul class="sidenav show-on-small-and-down" id="nav-mobile">
+                <li class="nav__item"> <a class="nav__link" href="#home" title="Home">Home</a> </li>
+                <li class="nav__item"> <a class="nav__link" href="#about" title="About Section">About</a> </li>
+                <li class="nav__item"> <a class="nav__link" href="#skills" title="Skills Section">Skills</a> </li>
+                <li class="nav__item"> <a class="nav__link" href="#experience" title="Experience Section">Experience</a>
+                </li>
+                <li class="nav__item"> <a class="nav__link" href="#projects" title="Projects Section">Projects</a> </li>
+                <li class="nav__item"> <a class="nav__link" href="#contact" title="Contact Section">Contact Me</a> </li>
+            </ul>
+        </div>
+
+
+        <div class="container">
+
+            <section class="section scrollspy" id="home"></section>
+
+            <!-- Include About Partial -->
+            <section class="section about scrollspy" id="about">
+                <div class="panel panel-default">
+                    <div class="panel-body">
+                        <div class="profile-pic">
+                            <img src="/assets/images/tt-flag.jpg" alt="" class="circle responsive-img">
+                        </div>
+                        <div class="intro-content">
+                            <h2>I'm Neil Symester</h2>
+                            <span>Front End Web Developer</span>
+                            <p>I build sites of dreams.</p>
+                            <div class="input-field">
+                                <a href="#contact" class="btn wave-effect waves-light btn-info blue">Contact Me</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 01 Include Skills Partial -->
+            <section class="section scrollspy" id="skills">
+                <h2 class="section__title">01 Skills<i class="material-icons">settings</i></h2>
+                <div class="panel panel-default blue white-text">
+                    <div class="panel-body">
+                        <div class="row">
+                            <div class="col s12 m6">
+                                <div class="row">
+                                    <!-- people skills" or "interpersonal skills, soft skills relate to the way you relate to and interact with other people. -->
+                                    <div class="col s2 skills__icon">
+                                        <i class="material-icons">person</i>
+                                    </div>
+                                    <div class="col s10">
+                                        <h3>Soft Skills </h3>
+                                        <!-- Loops through "images" array -->
+
+                                        <p>Communication</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 80%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                        <p>Team Work</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 95%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                        <p>Creativity</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 80%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                        <p>Dedication</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 85%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <!--//.row -->
+
+                                <div class="row">
+                                    <!-- Hard skills are teachable abilities or skill sets that are easy to quantify-->
+                                    <div class="col s2 skills__icon">
+                                        <i class="material-icons">person</i>
+                                    </div>
+                                    <div class="col s10">
+                                        <h3>Hard Skills </h3>
+                                        <!-- Loops through "images" array -->
+
+                                        <p>Adobe Photoshop</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 70%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                        <p>WordPress</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 85%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                        <p>Git</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 65%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                        <p>Umbraco CMS</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 55%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <!--//.row -->
+                            </div><!-- //.col .s6 -->
+                            <div class="col s12 m6">
+                                <div class="row">
+                                    <div class="col s2 skills__icon">
+                                        <i class="material-icons">build</i>
+                                    </div>
+                                    <div class="col s10">
+                                        <h3>Programming Languages, Libraries &amp; Frameworks</h3>
+                                        <!-- Loops through "images" array -->
+
+                                        <p>JavaScript</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 85%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                        <p>HTML</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 95%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                        <p>CSS</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 90%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                        <p>jQuery</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 85%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                        <p>Bootstrap</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 85%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                        <p>SASS</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 85%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                        <p>C#</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 65%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                        <p>PHP</p>
+                                        <div class="progress">
+                                            <div class="determinate white" style="width: 65%;">
+                                                <i class="material-icons">lens</i>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div><!-- //.col .s6 -->
+                        </div><!-- //.row -->
+                    </div><!-- //.panel-body -->
+                </div><!-- //.panel -->
+            </section>
+
+            <!-- 02 Include Experience Partial -->
+            <section class="section scrollspy" id="experience">
+
+                <h2 class="section__title">02 Experience<i class="material-icons">work</i></h2>
+
+                <div class="timeline">
+
+                    <!-- Loops through "images" array -->
+
+                    <div class="timeline__container timeline__left">
+
+                        <div class="timeline__content">
+                            <p class="timeline__date">September 2015 - Present</p>
+                            <h3>Towergate</h3>
+                            <p class="timeline__position">Front End Developer</p>
+                            <p class="timeline__summary">Currently using ITCSS architecture to modularise the styles for
+                                the main website, <a href="http://www.towergateinsurance.co.uk"
+                                    target="_blank">www.towergateinsurance.co.uk</a>, which has a page for each of its
+                                200 products (approx.). I continue to build websites, using ITCSS and writing modular
+                                JavaScript.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline__container timeline__right">
+
+                        <div class="timeline__content">
+                            <p class="timeline__date">April 2015 - August 2015</p>
+                            <h3>Pixel Twist (CWM Digital)</h3>
+                            <p class="timeline__position">Front End Developer</p>
+                            <p class="timeline__summary">Enhanced the user experience for <a
+                                    href="http://www.littleandwild.co.uk" target="_blank">www.littleandwild.co.uk</a> by
+                                building a WordPress custom toy box decorator plugin. The plugin allows the customer to
+                                drag and drop and resize images onto a box and remove them. It allows them to preview
+                                their design and then to purchase it through WooCommerce.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline__container timeline__left">
+
+                        <div class="timeline__content">
+                            <p class="timeline__date">October 2014 - March 2015</p>
+                            <h3>CWM</h3>
+                            <p class="timeline__position">Web Developer</p>
+                            <p class="timeline__summary">Working in the city in the Heron Tower, was nice. Built a
+                                responsive company formation application. Built the front end using HTML, CSS and
+                                modular jQuery; and for the backend I used CodeIgniter. At this point in my career I
+                                made a conscious decision to concentrate on Front-end development.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline__container timeline__right">
+
+                        <div class="timeline__content">
+                            <p class="timeline__date">September 2009 - July 2014</p>
+                            <h3>Private</h3>
+                            <p class="timeline__position">Web Developer</p>
+                            <p class="timeline__summary">No serious work at this time. Took the time to study. But I
+                                still had some bits and pieces of web work.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline__container timeline__left">
+
+                        <div class="timeline__content">
+                            <p class="timeline__date">January 2008 - October 2009</p>
+                            <h3>E3 Media</h3>
+                            <p class="timeline__position">Web Developer</p>
+                            <p class="timeline__summary">Got to work for an Agency again. Felt good, had a good mentor
+                                when it came to front-end build. I got a better understanding of HTML, CSS and
+                                JavaScript and my first encounter with jQuery. </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline__container timeline__right">
+
+                        <div class="timeline__content">
+                            <p class="timeline__date">May 2005 - July 2006</p>
+                            <h3>Parliamentary and Health Service Ombudsman</h3>
+                            <p class="timeline__position">Web Developer</p>
+                            <p class="timeline__summary">Working at the Parliamentary and Health Service Ombudsman was
+                                nice, it allowed me to rebuild a website improving my skills in HTML, CSS and some
+                                JavaScript.</p>
+                        </div>
+                    </div>
+
+
+                </div>
+            </section>
+
+            <!-- 03 Include Projects Partial -->
+            <section class="section scrollspy" id="projects">
+                <h2 class="section__title">03 Projects<i class="material-icons">view_list</i></h2>
+                <div id="loader" style="display: none;">
+                    <div class="loader-icon"></div>
+                </div>
+                <div class="project screenshots" id="project-item">
+                    <div class="row">
+
+                        <div class="col s6 m4 l3 project__item">
+                            <a href="projects-overview.html" class="project__link clearfix" data-action="#project-two">
+                                <div class="project">
+                                    <img class="project__image responsive-img" src="/assets/images/geo-logo.png"
+                                        alt="Avatar">
+                                    <div class="project__overlay">
+                                        <div class="project__text">
+                                            <h5>Front-end Build</h5>
+                                            <p>Using Bootstrap with custom components and an Umbraco CMS</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col s6 m4 l3 project__item">
+                            <a href="projects-overview.html" class="project__link clearfix" data-action="#project-one">
+                                <div class="project">
+                                    <img class="project__image responsive-img" src="/assets/images/ardonagh-logo.png"
+                                        alt="Avatar">
+                                    <div class="project__overlay">
+                                        <div class="project__text">
+                                            <h5>Front-end Build</h5>
+                                            <p>Using Bootstrap and an Umbraco CMS</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col s6 m4 l3 project__item">
+                            <a href="projects-overview.html" class="project__link clearfix"
+                                data-action="#project-three">
+                                <div class="project">
+                                    <img class="project__image responsive-img"
+                                        src="/assets/images/towergate-insurance-logo.png" alt="Avatar">
+                                    <div class="project__overlay">
+                                        <div class="project__text">
+                                            <h5>Front-end Build</h5>
+                                            <p>A front end build with a customised grid system and an Umbraco CMS</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col s6 m4 l3 project__item">
+                            <a href="projects-overview.html" class="project__link clearfix" data-action="#project-four">
+                                <div class="project">
+                                    <img class="project__image responsive-img"
+                                        src="/assets/images/little-and-wild-logo.png" alt="Avatar">
+                                    <div class="project__overlay">
+                                        <div class="project__text">
+                                            <h5>WordPress Plugin</h5>
+                                            <p>A custom toy box decorator plugin</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col s6 m4 l3 project__item">
+                            <a href="projects-overview.html" class="project__link clearfix" data-action="#project-five">
+                                <div class="project">
+                                    <img class="project__image responsive-img"
+                                        src="/assets/images/javascript-the-weird-parts.png" alt="Avatar">
+                                    <div class="project__overlay">
+                                        <div class="project__text">
+                                            <h5>JavaScript: Understanding the Weird Parts</h5>
+                                            <p>An advanced JavaScript course.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col s6 m4 l3 project__item">
+                            <a href="projects-overview.html" class="project__link clearfix" data-action="#project-six">
+                                <div class="project">
+                                    <img class="project__image responsive-img" src="/assets/images/css-architecture.png"
+                                        alt="Avatar">
+                                    <div class="project__overlay">
+                                        <div class="project__text">
+                                            <h5>Become the CSS Hero of Your Office with CSS Architecture</h5>
+                                            <p></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="sa-project-gallery-view" id="project-gallery-view" style="display:none;"></div>
+                <div class="back-btn">
+                    <div class="input-field col s6 offset-s4 offset-m5">
+                        <button id="back-button" type="submit" class="waves-effect waves-light blue btn"><i
+                                class="material-icons">arrow_back</i>Go Back</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 04 Include Contact Partial -->
+            <section class="section scrollspy" id="contact">
+                <h2 class="section__title">04 Contact <i class="material-icons">contacts</i></h2>
+                <div class="panel panel-default">
+                    <div class="panel-body panel-body--form">
+                        <div class="contact-form">
+                            <form id="contactForm" action="#" method="post">
+                                <div id="msgSubmit"
+                                    class="msgSubmit center-align fadeInUp animated text-success blue-text hidden">
+                                </div>
+                                <div class="row">
+                                    <div class="input-field col s12 m6">
+                                        <input type="text" class="validate" id="fullname" name="fullname" required
+                                            data-error="NEW ERROR MESSAGE">
+                                        <label for="fullname">Full Name *</label>
+                                    </div>
+                                    <div class="input-field col s12 m6">
+                                        <input type="email" class="validate" id="email" name="email" required>
+                                        <label for="email">Email *</label>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="input-field col s12">
+                                        <input type="text" class="validate" id="subject" name="subject" required>
+                                        <label for="subject">Subject *</label>
+                                    </div>
+                                    <div class="input-field col s12">
+                                        <textarea id="message" name="message" class="materialize-textarea" required
+                                            rows="3" spellcheck="true"></textarea>
+                                        <label for="message">Message *</label>
+                                    </div>
+                                    <div>
+                                        <div class="input-field col s6 offset-s4 offset-m5">
+                                            <button type="submit"
+                                                class="form__submit waves-effect waves-light btn blue btn-info">Submit</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- slides end -->
+    </main>
+
+
+    <!-- Include Footer Partial -->
+    <!-- Include all compiled plugins (below), or include individual files as needed -->
+    <script src="/assets/js/jquery.js"></script>
+    <script src="/assets/materialize/js/materialize.js"></script>
+    <script src="/build/bundle.js"></script>
+</body>
+
+</html>
