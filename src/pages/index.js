@@ -1,3 +1,23 @@
-import React from "react";
+import React from "react"
 
-export default () => <h1>Hello Gatsby!</h1>;
+import Head from "../components/head"
+import Layout from "../components/layout"
+import AboutMe from "../components/about-me"
+import Skills from "../components/skills"
+import Experience from "../components/experience"
+import Projects from "../components/projects"
+
+const IndexPage = () => {
+  return (
+    <Layout>
+      <Head title="" />
+      <section className="section scrollspy" id="home"></section>
+      <AboutMe />
+      <Skills />
+      <Experience />
+      <Projects />
+    </Layout>
+  )
+}
+
+export default IndexPage
