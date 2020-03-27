@@ -1,4 +1,4 @@
-# Site-Of-Dreams
+# Site Of Dreams
 
 ## 1. Setup gatsby without `gatsby new`
 
