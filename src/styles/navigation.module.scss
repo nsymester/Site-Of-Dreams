@@ -1,0 +1,25 @@
+/** @group navigation */
+
+.nav__link {
+  opacity: 0.8;
+  letter-spacing: 0.1rem;
+}
+
+.nav__link:hover {
+  opacity: 1;
+  background-color: inherit;
+  border-bottom: 2px solid white;
+  font-weight: 300;
+}
+
+.nav .nav__main .nav__item.active {
+  background-color: transparent;
+}
+
+nav ul a.active {
+  background: rgba(0, 0, 0, 0.2);
+  background-color: transparent;
+  border-bottom: 2px solid white;
+  font-weight: 300;
+  opacity: 1 !important;
+}
