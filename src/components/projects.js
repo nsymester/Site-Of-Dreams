@@ -1,12 +1,91 @@
-import React from "react"
+import React, { useState, useEffect } from "react" //
 import { graphql, useStaticQuery } from "gatsby"
-import { documentToReactComponents } from "@contentful/rich-text-react-renderer"
+import $ from "jquery"
 
-// import { node } from "prop-types"
-
-let options
+import ViewProject from "./view-project"
 
 const Projects = () => {
+  // cacheDOM
+  // @ref: https://scotch.io/tutorials/5-ways-to-convert-react-class-components-to-functional-components-w-react-hooks#toc-class-with-state-and-componentdidmount
+  const [dataProjectGalleryView, setDataProjectGalleryView] = useState(null)
+  const [dataProjectItem, setDataProjectItem] = useState(null)
+  const [preLoader, setPreLoader] = useState(null)
+  const [backButton, setbackButton] = useState(null)
+  const [backBtn, setbackBtn] = useState(null)
+  const [dataAnimate, setDataAnimate] = useState(null)
+  const [projectData, setProjectData] = useState(null)
+
+  useEffect(() => {
+    setDataProjectGalleryView($("#project-gallery-view"))
+    setDataProjectItem($("#project-item"))
+    setPreLoader($("#loader"))
+    setbackButton($("#back-button"))
+    setbackBtn($(".back-btn"))
+    setDataAnimate($("[data-animate]"))
+  }, [])
+
+  /**
+   * view a project
+   *
+   * @var  {[type]}
+   */
+  const viewProject = function(evt, data) {
+    evt.preventDefault()
+
+    backButton.click(returnToGallery)
+
+    dataProjectItem.animate(
+      { marginLeft: "-120%" },
+      { duration: 400, queue: false }
+    )
+    dataProjectItem.fadeOut(400)
+
+    setTimeout(function() {
+      preLoader.show()
+    }, 400)
+
+    setTimeout(function() {
+      setProjectData(data.node)
+      preLoader.hide()
+      dataProjectGalleryView.fadeIn(600)
+      backBtn.show().fadeIn(600)
+    }, 800)
+  }
+
+  /**
+   * return to gallery of projects
+   *
+   * @param   {object}  evt  event that takes place in the DOM
+   *
+   */
+  function returnToGallery(evt) {
+    evt.preventDefault()
+
+    dataAnimate.each(function() {
+      $(this).addClass($(this).attr("data-animate"))
+    })
+
+    dataProjectGalleryView.fadeOut(400)
+
+    setTimeout(function() {
+      dataProjectItem.animate(
+        { marginLeft: "0" },
+        { duration: 400, queue: false }
+      )
+      dataProjectItem.fadeIn(400)
+      backBtn.hide()
+    }, 400)
+
+    setTimeout(function() {
+      dataProjectItem
+        .find(".fadeInRight, .fadeInLeft, .fadeInUp, .fadeInDown")
+        .removeClass("fadeInRight")
+        .removeClass("fadeInLeft")
+        .removeClass("fadeInUp")
+        .removeClass("fadeInDown")
+    }, 1500)
+  }
+
   const data = useStaticQuery(graphql`
     query {
       allContentfulProject {
@@ -19,6 +98,14 @@ const Projects = () => {
                 url
               }
             }
+            altText
+            header
+            summary
+            anchor
+            date
+            keywords
+            client
+            liveView
             description {
               json
             }
@@ -39,28 +126,13 @@ const Projects = () => {
       <div className="project screenshots" id="project-item">
         <div className="row">
           {data.allContentfulProject.edges.map(edge => {
-            options = {
-              // override how specific node types are rendered
-              renderNode: {
-                text: node => {
-                  const title = node.data.value
-                  const body = node.data.value
-                  return (
-                    <div className="project__text">
-                      <h5>{title}</h5>
-                      <p>{body}</p>
-                    </div>
-                  )
-                },
-              },
-            }
-
             return (
               <div className="col s6 m4 l3 project__item" key={edge.node.id}>
                 <a
                   href="projects-overview.html"
                   className="project__link clearfix"
                   data-action="/#project-two"
+                  onClick={evt => viewProject(evt, edge)}
                 >
                   <div className="project">
                     <img
@@ -69,10 +141,8 @@ const Projects = () => {
                       alt="Avatar"
                     />
                     <div className="project__overlay">
-                      {documentToReactComponents(
-                        edge.node.description.json,
-                        options
-                      )}
+                      <h5>{edge.node.header}</h5>
+                      <p>{edge.node.summary}</p>
                     </div>
                   </div>
                 </a>
@@ -85,7 +155,9 @@ const Projects = () => {
         className="sa-project-gallery-view"
         id="project-gallery-view"
         style={{ display: "none" }}
-      ></div>
+      >
+        <ViewProject data={projectData} />
+      </div>
       <div className="back-btn">
         <div className="input-field col s6 offset-s4 offset-m5">
           <button
