@@ -226,6 +226,9 @@ a[disabled="disabled"] {
   z-index: 99;
 }
 
+.sidenav {
+  transition: transform 0.3s ease-in-out;
+}
 /** @group about section */
 /* line 65, /Users/neilsymester/Desktop/portfolio/src/stylesheets/_components.scss */
 .about {
