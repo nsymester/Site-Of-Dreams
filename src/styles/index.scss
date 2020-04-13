@@ -643,3 +643,28 @@ textarea.materialize-textarea {
 }
 
 /*# sourceMappingURL=styles.css.map */
+
+@media only screen and (min-width: 601px) {
+  nav,
+  nav .nav-wrapper i,
+  nav .sidenav-trigger,
+  nav .sidenav-trigger i {
+    height: 64px;
+    line-height: 64px;
+  }
+}
+
+@media only screen and (min-width: 993px) {
+  nav .sidenav-trigger {
+    display: none;
+  }
+}
+
+nav .sidenav-trigger {
+  float: left;
+  position: relative;
+  z-index: 1;
+  height: 56px;
+  margin: 0 18px;
+  color: #fff;
+}
