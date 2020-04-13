@@ -54,6 +54,7 @@ const menuItems = [
 const Header = () => {
   // let pageBody = document.querySelector("html, body")
 
+  // ref: https://codepen.io/maximakymenko/pen/aboWJpX?editors=0010
   const [open, setOpen] = useState(false)
   const node = useRef()
   useOnClickOutside(node, () => setOpen(false))
@@ -67,17 +68,6 @@ const Header = () => {
   let slide = open
     ? { transform: `translateX(0)` }
     : { transform: `translateX(-100%)` }
-  // function animate(elem) {
-  //   let top = 0
-  //   function frame() {
-  //     top++ // update parameters
-  //     elem.style.top = top + "px" // show frame
-  //     if (top === 100)
-  //       // check finish condition
-  //       clearInterval(id)
-  //   }
-  //   let id = setInterval(frame, 10) // draw every 10ms
-  // }
 
   // Each instance of this component has a cache of click handlers
   // that are unique to it.
@@ -134,8 +124,7 @@ const Header = () => {
         <nav className="nav">
           <div className="nav-wrapper blue">
             <div className="container">
-              <a
-                href="/#"
+              <button
                 data-target="nav-mobile"
                 className="sidenav-trigger show-on-small"
                 ref={node}
@@ -143,7 +132,7 @@ const Header = () => {
                 onClick={() => setOpen(!open)}
               >
                 <i className="material-icons">menu</i>
-              </a>
+              </button>
               <ul className="nav__main center hide-on-med-and-down">
                 {menuItems.map(menuItem => (
                   <li className="nav__item" key={menuItem.link}>
