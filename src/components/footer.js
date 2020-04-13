@@ -1,6 +1,6 @@
 import React from "react"
 import { Helmet } from "react-helmet"
-import { withPrefix, graphql, useStaticQuery } from "gatsby"
+import { graphql, useStaticQuery } from "gatsby" // withPrefix,
 // import $ from "jQuery"
 
 import footerStyles from "./footer.module.scss"
@@ -20,14 +20,14 @@ const Footer = () => {
     <footer className={footerStyles.footer}>
       <p>Created by {data.site.siteMetadata.author}, &copy; 2020</p>
       <Helmet>
-        <script
+        {/* <script
           src={withPrefix("js/jquery.js")}
           type="text/javascript"
         ></script>
         <script
           src={withPrefix("js/materialize.js")}
           type="text/javascript"
-        ></script>
+        ></script> */}
         {/* <script
           src={withPrefix("js/bundle.js")}
           type="text/javascript"
