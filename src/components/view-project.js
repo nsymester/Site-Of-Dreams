@@ -2,7 +2,6 @@ import React from "react"
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer"
 
 const ViewProject = function(props) {
-  console.log({ props })
   return props.data ? (
     <div>
       <div className="single-project" id={props.data.anchor}>
