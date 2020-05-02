@@ -11,6 +11,7 @@ const BlogPage = () => {
       allContentfulBlogPost(sort: { fields: publishedDate, order: DESC }) {
         edges {
           node {
+            id
             title
             slug
             publishedDate(formatString: "MMMM Do, YYYY")
@@ -19,8 +20,6 @@ const BlogPage = () => {
       }
     }
   `)
-
-  console.log(data)
 
   return (
     <Layout>

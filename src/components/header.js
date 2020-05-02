@@ -104,7 +104,7 @@ const Header = () => {
             } else {
               window.location.hash = evt.target.hash
             }
-            console.log({ navLinks })
+
             navLinks.forEach(navLink => {
               navLink.classList.remove("active")
             })

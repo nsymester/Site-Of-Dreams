@@ -13,11 +13,11 @@ class ContactMe extends React.Component {
       },
     }
 
+    // https://stackoverflow.com/questions/38093760/how-to-access-a-dom-element-in-react-what-is-the-equilvalent-of-document-getele
     this.msgSubmit = React.createRef()
     this.formSubmit = React.createRef()
 
     this.handleFormChange = this.handleFormChange.bind(this)
-    this.handleClearForm = this.handleClearForm.bind(this)
     this.handleFormSubmit = this.handleFormSubmit.bind(this)
     this.handleInputFocus = this.handleInputFocus.bind(this)
     this.handleInputBlur = this.handleInputBlur.bind(this)
@@ -42,16 +42,6 @@ class ContactMe extends React.Component {
       () => console.log(this.state.newUser)
     )
   }
-
-  // cacheDOM
-  // @ref: https://scotch.io/tutorials/5-ways-to-convert-react-class-components-to-functional-components-w-react-hooks#toc-class-with-state-and-componentdidmount
-  // const [msgSubmit, setMsgSubmit] = useState(null)
-  // const [formSubmit, setFormSubmit] = useState(null)
-
-  // useEffect(() => {
-  //   setMsgSubmit($(".msgSubmit"))
-  //   setFormSubmit($(".form__submit"))
-  // }, [])
 
   handleFormSubmit(evt) {
     evt.preventDefault()
@@ -138,10 +128,10 @@ class ContactMe extends React.Component {
                       name="fullname"
                       required
                       data-error="NEW ERROR MESSAGE"
-                      defaultValue={this.state.newUser.fullname}
                       onChange={this.handleFormChange}
                       onFocus={this.handleInputFocus}
                       onBlur={this.handleInputBlur}
+                      value={this.state.newUser.fullname}
                     />
                     <label htmlFor="fullname">Full Name *</label>
                   </div>
@@ -152,10 +142,10 @@ class ContactMe extends React.Component {
                       id="email"
                       name="email"
                       required
-                      defaultValue={this.state.newUser.email}
                       onChange={this.handleFormChange}
                       onFocus={this.handleInputFocus}
                       onBlur={this.handleInputBlur}
+                      value={this.state.newUser.email}
                     />
                     <label htmlFor="email">Email *</label>
                   </div>
@@ -168,10 +158,10 @@ class ContactMe extends React.Component {
                       id="subject"
                       name="subject"
                       required
-                      defaultValue={this.state.newUser.subject}
                       onChange={this.handleFormChange}
                       onFocus={this.handleInputFocus}
                       onBlur={this.handleInputBlur}
+                      value={this.state.newUser.subject}
                     />
                     <label htmlFor="subject">Subject *</label>
                   </div>
@@ -183,10 +173,10 @@ class ContactMe extends React.Component {
                       required
                       rows="3"
                       spellCheck="true"
-                      defaultValue={this.state.newUser.message}
                       onChange={this.handleFormChange}
                       onFocus={this.handleInputFocus}
                       onBlur={this.handleInputBlur}
+                      value={this.state.newUser.message}
                     ></textarea>
                     <label htmlFor="message">Message *</label>
                   </div>
