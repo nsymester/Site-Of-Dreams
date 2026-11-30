@@ -1,4 +1,5 @@
 module.exports = {
+  pathPrefix: "/Site-Of-Dreams",
   siteMetadata: {
     title: "Neil Symester's Portfolio",
     author: "Neil Symester",
